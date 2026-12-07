@@ -1,4 +1,3 @@
-# Welcome to your DocLingual project
 # 🌐 DocLingual – AI-Powered Multilingual Document Understanding and Analysis Platform
 
 ## 📌 Project Overview
